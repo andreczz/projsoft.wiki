@@ -24,27 +24,43 @@ Contato: giovannilavia123@gmail.com
 
 ## Samuel Lopes Pereira
 
+
 Resumo:
+
 Agente de negócios – Caixa, no Banco Bradesco, com experiencia em atendimento, vendas e processos administrativos de uma agência bancária. Estudante de Ciência da Computação a procura de uma oportunidade na área de tecnologia para se desenvolver. 
 
+
 Experiência Profissional:
+
 Banco Bradesco – Cajamar, SP
+
 Agosto 2022 – Atual
 
 Habilidades Técnicas:
+
 •	HTML
+
 •	CSS
+
 •	PHP
+
 •	Java
+
 •	C
+
 •	C++
+
 •	Python
 
+
 Educação: 
+
 Ciência da Computação – Bacharelado (Mackenzie – Quarto semestre)
 Inglês – Avançado (CNA – 7/10)
 
+
 Reconhecimento e Prêmios:
+
 Medalhista de Bronze na OBMEP (Olimpíada Brasileira de Matemática em escolas Públicas) – 2015
 
 
