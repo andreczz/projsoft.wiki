@@ -17,6 +17,10 @@ Minha formação acadêmica está em progresso, e aliada ao meu comprometimento 
 
 andrecizotti@gmail.com
 
+### Linkedin:
+
+https://www.linkedin.com/in/andr%C3%A9-araujo-cizotti-53481b28a
+
 <hr>
 
 ## Giovanni Alves Lavia:
