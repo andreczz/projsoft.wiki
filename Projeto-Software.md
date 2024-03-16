@@ -59,7 +59,7 @@ Ciência da Computação – Bacharelado (Mackenzie – Quarto semestre)
 Inglês – Avançado (CNA – 7/10)
 
 
-# Reconhecimento e Prêmios:
+### Reconhecimento e Prêmios:
 
 Medalhista de Bronze na OBMEP (Olimpíada Brasileira de Matemática em escolas Públicas) – 2015
 
