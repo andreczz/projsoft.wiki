@@ -15,6 +15,7 @@ Contato: andrecizotti@gmail.com
 
 Aluno de Ciência da computação na Universidade Presbiteriana Mackenzie.
 Tenho conhecimento nas linguagens python, html, css, javascript, C, Java, SQL, assembly.
+
 Procuro uma oportunidade para aprimorar meus conhecimentos e colocar em prática aquilo já sei.
 
 Contato: giovannilavia123@gmail.com
@@ -22,4 +23,28 @@ Contato: giovannilavia123@gmail.com
 <hr>
 
 ## Samuel Lopes Pereira
+
+Resumo:
+Agente de negócios – Caixa, no Banco Bradesco, com experiencia em atendimento, vendas e processos administrativos de uma agência bancária. Estudante de Ciência da Computação a procura de uma oportunidade na área de tecnologia para se desenvolver. 
+
+Experiência Profissional:
+Banco Bradesco – Cajamar, SP
+Agosto 2022 – Atual
+
+Habilidades Técnicas:
+•	HTML
+•	CSS
+•	PHP
+•	Java
+•	C
+•	C++
+•	Python
+
+Educação: 
+Ciência da Computação – Bacharelado (Mackenzie – Quarto semestre)
+Inglês – Avançado (CNA – 7/10)
+
+Reconhecimento e Prêmios:
+Medalhista de Bronze na OBMEP (Olimpíada Brasileira de Matemática em escolas Públicas) – 2015
+
 
