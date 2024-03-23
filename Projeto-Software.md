@@ -34,6 +34,10 @@ Procuro uma oportunidade para aprimorar meus conhecimentos e colocar em prática
 
 giovannilavia123@gmail.com
 
+### Linkedin:
+
+https://www.linkedin.com/in/giovanni-alves-lavia-053678249/
+
 <hr>
 
 ## Samuel Lopes Pereira
