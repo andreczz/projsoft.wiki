@@ -10,4 +10,4 @@
 
 <br>
 
-![image](https://github.com/andreczz/projsoft/assets/89709011/85ba942a-fddb-47d6-85a9-8ff0f709bdad)
+![image](https://github.com/andreczz/projsoft/assets/89709011/6dc630a8-9ee9-4065-a954-6a0477f27626)
