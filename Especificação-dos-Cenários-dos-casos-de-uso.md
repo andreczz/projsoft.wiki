@@ -26,6 +26,8 @@ Pontos de Extensão: Desocupa Agenda, Estorna Pagamento em caso de cancelamento.
 
 <hr>
 
+## Giovanni Alves Lavia - 10409448
+
 ### Caso de Uso 2: Atualiza currículo
 
 <br>
