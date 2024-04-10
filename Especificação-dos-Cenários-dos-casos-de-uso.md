@@ -22,6 +22,8 @@ Pontos de Inclusão: Realiza Pagamento.
 
 Pontos de Extensão: Desocupa Agenda, Estorna Pagamento em caso de cancelamento.
 
+<hr>
+
 ### Caso de Uso 2: Atualiza currículo
 
 <br>
@@ -41,6 +43,8 @@ Regras de Negócio: As informações devem ser verificadas antes da publicação
 Pré-condições: Professor logado na conta.
 
 Pós-condição: Informações atualizadas visíveis para os responsáveis.
+
+<hr>
 
 ### Caso de Uso 3: Realiza pagamento.
 
