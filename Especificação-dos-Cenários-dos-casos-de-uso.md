@@ -50,6 +50,8 @@ Pós-condição: Informações atualizadas visíveis para os responsáveis.
 
 <hr>
 
+## Samuel Lopes Pereira - 10403767
+
 ### Caso de Uso 3: Realiza pagamento.
 
 <br>
