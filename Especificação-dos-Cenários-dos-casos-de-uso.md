@@ -1,6 +1,6 @@
 # Especificação dos Casos de Uso
 
-Caso de Uso 1: Ocupa agenda do professor
+### Caso de Uso 1: Ocupa agenda do professor
 
 Identificador: UC01
 
@@ -22,7 +22,7 @@ Pontos de Inclusão: Realiza Pagamento.
 
 Pontos de Extensão: Desocupa Agenda, Estorna Pagamento em caso de cancelamento.
 
-Caso de Uso 2: Atualiza currículo
+### Caso de Uso 2: Atualiza currículo
 
 <br>
 
@@ -42,7 +42,7 @@ Pré-condições: Professor logado na conta.
 
 Pós-condição: Informações atualizadas visíveis para os responsáveis.
 
-Caso de Uso 3: Realiza pagamento.
+### Caso de Uso 3: Realiza pagamento.
 
 <br>
 
