@@ -10,4 +10,12 @@
 
 <hr>
 
+Caso de uso inicial:
+
 ![CasoDeUso (1) (2)](https://github.com/andreczz/projsoft/assets/89709011/3fb82a14-176d-4aa6-b83d-e0957b06dc66)
+
+<br>
+
+Caso de uso após correções: 
+
+![image](https://github.com/andreczz/projsoft/assets/145213573/5eccfb71-4ca8-407e-acaa-7c7e222dab29)
