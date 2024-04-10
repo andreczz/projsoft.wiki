@@ -1,5 +1,7 @@
 # Especificação dos Casos de Uso
 
+## André Araújo Haritov Cizotti - 10409439
+
 ### Caso de Uso 1: Ocupa agenda do professor
 
 Identificador: UC01
