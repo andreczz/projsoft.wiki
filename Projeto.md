@@ -8,6 +8,6 @@
 
 * Samuel Lopes Pereira - 10403767
 
-<br>
+<hr>
 
 ![CasoDeUso (1) (2)](https://github.com/andreczz/projsoft/assets/89709011/3fb82a14-176d-4aa6-b83d-e0957b06dc66)
