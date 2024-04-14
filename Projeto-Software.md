@@ -2,7 +2,7 @@
 
 O sistema "Educa fácil" consiste na modelagem de um sistema educativo, pensado para facilitar o acesso entre professores e alunos, onde temos como principal objetivo a comercialização de informações através de um ambiente digital onde os estudantes podem selecionar profissionais da educação especializados na área na qual buscam um conteúdo específico
 
-O projeto "Educa fácil" é um sistema inovador que conecta estudantes a professores particulares em diversas áreas de ensino, proporcionando um acesso fácil e conveniente à educação personalizada. Por meio dessa plataforma, os alunos podem encontrar professores qualificados para atender às suas necessidades de aprendizado, seja em matemática, ciências, idiomas ou outras disciplinas. O 'Educa em Casa' visa promover a excelência acadêmica e ajudar os estudantes a alcançarem seu máximo potencial educacional, tudo isso no conforto de seus lares.
+O projeto "Educa fácil" é um sistema inovador que conecta estudantes a professores particulares em diversas áreas de ensino, proporcionando um acesso fácil e conveniente à educação personalizada. Por meio dessa plataforma, os alunos podem encontrar professores qualificados para atender às suas necessidades de aprendizado, seja em matemática, ciências, idiomas ou outras disciplinas. O 'Educa fácil' visa promover a excelência acadêmica e ajudar os estudantes a alcançarem seu máximo potencial educacional, tudo isso no conforto de seus lares.
 
 # <hr>Mini currículos:<hr>
 
