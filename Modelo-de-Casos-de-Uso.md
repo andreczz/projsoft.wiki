@@ -24,4 +24,4 @@
 
 ## Caso de uso após segunda correção: 
 
-![image](https://github.com/andreczz/projsoft/assets/145213573/5eccfb71-4ca8-407e-acaa-7c7e222dab29)
+![Imagem do WhatsApp de 2024-04-14 à(s) 22 40 23_c05c4310](https://github.com/andreczz/projsoft/assets/150637524/6c45c527-f69b-45fe-947b-20623497c832)
