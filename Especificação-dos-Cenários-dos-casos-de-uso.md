@@ -24,6 +24,20 @@ Pontos de Inclusão: Realiza Pagamento.
 
 Pontos de Extensão: Desocupa Agenda, Estorna Pagamento em caso de cancelamento.
 
+* Fluxo Principal:
+1. O professor acessa a seção de agenda.
+1. Seleciona a opção para ocupar horários.
+1. Insere as informações necessárias nos campos relevantes (por exemplo, data, hora, duração).
+1. Confirma a ocupação dos horários.
+* Fluxos Alternativos:
+1. Alteração de Horários: O professor pode optar por alterar apenas alguns horários, sem necessidade de ocupar toda a agenda.
+1. Cancelamento: O professor pode cancelar a ocupação a qualquer momento antes da confirmação final.
+* Fluxos de Exceção:
+1. Falha na Ocupação: Se ocorrer um erro técnico que impeça a ocupação, o sistema deve informar o professor e sugerir uma nova tentativa mais tarde.
+* Regras de Negócio:
+1. Validação de Dados: As informações inseridas devem ser validadas para garantir que estão no formato correto.
+1. Permissões de Acesso: O professor deve ter permissões adequadas para realizar ocupações na agenda.
+
 <hr>
 
 ## Giovanni Alves Lavia - 10409448
@@ -48,6 +62,20 @@ Pré-condições: Professor logado na conta.
 
 Pós-condição: Informações atualizadas visíveis para os responsáveis.
 
+* Fluxo Principal:
+1. O usuário acessa a seção de currículo.
+1. Seleciona a opção para atualizar informações.
+1. Insere as novas informações nos campos relevantes.
+1. Confirma a atualização dos dados.
+* Fluxos Alternativos:
+1. Alteração de Informações: O usuário pode optar por alterar apenas algumas informações, sem necessidade de atualizar todo o currículo.
+1. Cancelamento: O usuário pode cancelar a atualização a qualquer momento antes da confirmação final.
+* Fluxos de Exceção:
+1. Falha na Atualização: Se ocorrer um erro técnico que impeça a atualização, o sistema deve informar o usuário e sugerir uma nova tentativa mais tarde.
+* Regras de Negócio:
+1. Validação de Dados: As informações inseridas devem ser validadas para garantir que estão no formato correto.
+1. Permissões de Acesso: O usuário deve ter permissões adequadas para realizar atualizações no currículo.
+
 <hr>
 
 ## Samuel Lopes Pereira - 10403767
@@ -71,3 +99,17 @@ Regras de Negócio: Pagamentos processados por gateway seguro, notificação env
 Pré-condições: Responsável deve estar logado e ter solicitado a aula.
 
 Pós-condição: Pagamento processado e confirmado, notificação enviada.
+
+* Fluxo Principal:
+1. O usuário acessa a seção de pagamento.
+1. Seleciona a opção para realizar um pagamento.
+1. Insere as informações necessárias nos campos relevantes (por exemplo, valor, método de pagamento).
+1. Confirma a realização do pagamento.
+* Fluxos Alternativos:
+1. Alteração de Método de Pagamento: O usuário pode optar por alterar o método de pagamento antes de confirmar a transação.
+1. Cancelamento: O usuário pode cancelar o pagamento a qualquer momento antes da confirmação final.
+* Fluxos de Exceção:
+1. Falha no Pagamento: Se ocorrer um erro técnico que impeça o pagamento, o sistema deve informar o usuário e sugerir uma nova tentativa mais tarde.
+* Regras de Negócio:
+1. Validação de Dados: As informações inseridas devem ser validadas para garantir que estão no formato correto.
+1. Permissões de Acesso: O usuário deve ter permissões adequadas para realizar pagamentos.
