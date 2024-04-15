@@ -16,6 +16,12 @@
 
 <br>
 
-## Caso de uso após correções: 
+## Caso de uso após primeira correção: 
+
+![image](https://github.com/andreczz/projsoft/assets/145213573/5eccfb71-4ca8-407e-acaa-7c7e222dab29)
+
+<br>
+
+## Caso de uso após segunda correção: 
 
 ![image](https://github.com/andreczz/projsoft/assets/145213573/5eccfb71-4ca8-407e-acaa-7c7e222dab29)
