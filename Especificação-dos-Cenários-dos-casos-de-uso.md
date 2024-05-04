@@ -51,39 +51,39 @@ Permissões de Acesso: O responsável pelo aluno deve ter permissões adequadas 
 
 ## Giovanni Alves Lavia - 10409448
 
-### Caso de Uso 2: Atualiza currículo
+### Caso de Uso 2: Atualiza Currículo 
 
-<br>
+**Identificador:** UC02
 
-Identificador: UC02
+**Nome:** Atualiza Currículo
 
-Nome: Atualiza Currículo.
+**Atores:** Professor, Sistema de Aulas Particulares
 
-Atores: Professor.
+**Sumário:** O professor acessa a plataforma e atualiza seu currículo, permitindo que os responsáveis pelos alunos vejam suas qualificações e experiências atualizadas.
 
-Sumário: Professor atualiza seu currículo na plataforma para informar os responsáveis pelos alunos.
+**Complexidade:** Baixa.
 
-Complexidade: Baixa.
+**Pré-condições:** O professor deve estar registrado na plataforma e ter permissões para editar seu perfil.
 
-Regras de Negócio: As informações devem ser verificadas antes da publicação.
+**Pós-condição:** O currículo do professor é atualizado no sistema, refletindo as alterações feitas.
 
-Pré-condições: Professor logado na conta.
+**Pontos de Inclusão:** N/A
 
-Pós-condição: Informações atualizadas visíveis para os responsáveis.
+**Pontos de Extensão:** N/A
 
-* Fluxo Principal:
-1. O usuário acessa a seção de currículo.
-1. Seleciona a opção para atualizar informações.
-1. Insere as novas informações nos campos relevantes.
-1. Confirma a atualização dos dados.
-* Fluxos Alternativos:
-1. Alteração de Informações: O usuário pode optar por alterar apenas algumas informações, sem necessidade de atualizar todo o currículo.
-1. Cancelamento: O usuário pode cancelar a atualização a qualquer momento antes da confirmação final.
-* Fluxos de Exceção:
-1. Falha na Atualização: Se ocorrer um erro técnico que impeça a atualização, o sistema deve informar o usuário e sugerir uma nova tentativa mais tarde.
-* Regras de Negócio:
-1. Validação de Dados: As informações inseridas devem ser validadas para garantir que estão no formato correto.
-1. Permissões de Acesso: O usuário deve ter permissões adequadas para realizar atualizações no currículo.
+**Fluxo Principal:** O professor acessa a plataforma. Ele navega até a seção do perfil e seleciona a opção para editar o currículo. O professor faz as alterações necessárias e salva as mudanças. O sistema atualiza o currículo no perfil do professor.
+
+**Fluxos Alternativos:**
+Falha na Atualização - Se ocorrer um erro técnico que impeça a atualização, o sistema deve informar o professor e sugerir uma nova tentativa mais tarde.
+Visualização - Os responsáveis pelos alunos podem visualizar o currículo atualizado do professor ao visitar seu perfil.
+
+**Fluxos de Exceção:**
+Permissões Insuficientes - Se o professor não tiver permissões suficientes para editar seu currículo, ele será informado pelo sistema.
+Dados Inválidos - Se as informações inseridas não forem válidas ou estiverem incompletas, o sistema informará o professor para corrigi-las antes de salvar.
+
+**Regras de Negócio:**
+Validação dos Dados - As informações inseridas devem ser validadas pelo sistema para garantir que estão no formato correto.
+Permissões de Acesso - O professor deve ter permissões adequadas para realizar alterações em seu próprio currículo.
 
 <hr>
 
