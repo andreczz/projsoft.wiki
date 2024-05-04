@@ -51,7 +51,7 @@ Permissões de Acesso: O responsável pelo aluno deve ter permissões adequadas 
 
 ## Giovanni Alves Lavia - 10409448
 
-### Caso de Uso 2: Atualiza Currículo 
+### Caso de Uso 2: Reserva aula 
 
 **Identificador:** UC02
 
