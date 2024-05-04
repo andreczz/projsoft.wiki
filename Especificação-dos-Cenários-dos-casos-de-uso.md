@@ -2,41 +2,50 @@
 
 ## André Araújo Haritov Cizotti - 10409439
 
-### Caso de Uso 1: Ocupa agenda do professor
+###  Caso de Uso 1: Ocupa Agenda do Professor
+ **Identificador:** UC01
 
-Identificador: UC01
+ **Nome:** Ocupa Agenda do Professor
 
-Nome: Ocupa Agenda do Professor
+ **Atores:** Responsável pelo aluno, Instituição Financeira
 
-Atores: Responsável pelo aluno, Professor
+ **Sumário:** O responsável pelo aluno adiciona o cartão na plataforma e confirma a aula, ocupando a agenda do professor após a confirmação do pagamento.
 
-Sumário: O responsável pelo aluno realiza o pagamento e ocupa a agenda do professor para uma aula particular.
+ **Complexidade:** Média.
 
-Complexidade: Média.
+**Pré-condições:**
+O responsável deve ter escolhido o professor e solicitado a aula.
+Adicionou o cartão na plataforma e confirmou a solicitação da aula.
+A instituição financeira confirmou o pagamento.
 
-Regras de Negócio: A agenda só pode ser ocupada após a confirmação do pagamento.
+**Pós-condição:**
+A agenda do professor é atualizada, indicando ocupação no horário específico para realizar as atividades educacionais planejadas.
 
-Pré-condições: O responsável deve ter solicitado a aula e efetuado o pagamento.
+**Pontos de Inclusão:** 
+Confirma Pagamento pela Instituição Financeira.
+Escolhe Professor e Solicita Aula pelo Responsável pelo Aluno.
 
-Pós-condição: A agenda do professor é atualizada, indicando ocupação no horário específico.
+**Pontos de Extensão:**
+Desocupa Agenda em caso de cancelamento da aula ou falha na confirmação do pagamento.
+Estorna Pagamento em caso de cancelamento da solicitação da aula ou falha técnica.
 
-Pontos de Inclusão: Realiza Pagamento.
+**Fluxo Principal:**
+O responsável pelo aluno escolhe o professor e solicita a aula.
+O responsável adiciona o cartão na plataforma e confirma a solicitação da aula.
+A instituição financeira confirma o pagamento.
+A agenda do professor é atualizada, indicando ocupação no horário específico para realizar as atividades educacionais planejadas.
 
-Pontos de Extensão: Desocupa Agenda, Estorna Pagamento em caso de cancelamento.
+**Fluxos Alternativos:**
+Alteração de Horários: O responsável pelo aluno pode optar por alterar apenas alguns horários, sem necessidade de ocupar toda a agenda.
+Cancelamento: O responsável pelo aluno pode cancelar a ocupação a qualquer momento antes da confirmação final.
 
-* Fluxo Principal:
-1. O professor acessa a seção de agenda.
-1. Seleciona a opção para ocupar horários.
-1. Insere as informações necessárias nos campos relevantes (por exemplo, data, hora, duração).
-1. Confirma a ocupação dos horários.
-* Fluxos Alternativos:
-1. Alteração de Horários: O professor pode optar por alterar apenas alguns horários, sem necessidade de ocupar toda a agenda.
-1. Cancelamento: O professor pode cancelar a ocupação a qualquer momento antes da confirmação final.
-* Fluxos de Exceção:
-1. Falha na Ocupação: Se ocorrer um erro técnico que impeça a ocupação, o sistema deve informar o professor e sugerir uma nova tentativa mais tarde.
-* Regras de Negócio:
-1. Validação de Dados: As informações inseridas devem ser validadas para garantir que estão no formato correto.
-1. Permissões de Acesso: O professor deve ter permissões adequadas para realizar ocupações na agenda.
+**Fluxos de Exceção:**
+Falha na Ocupação: Se ocorrer um erro técnico que impeça a ocupação, o sistema deve informar o responsável pelo aluno e sugerir uma nova tentativa mais tarde.
+Falha na Confirmação do Pagamento: Se a instituição financeira não conseguir confirmar o pagamento, o sistema deve informar o responsável pelo aluno e sugerir uma nova tentativa mais tarde.
+
+**Regras de Negócio:**
+Validação de Dados: As informações inseridas devem ser validadas para garantir que estão no formato correto.
+Permissões de Acesso: O responsável pelo aluno deve ter permissões adequadas para realizar ocupações na agenda.
 
 <hr>
 
