@@ -2,50 +2,45 @@
 
 ## André Araújo Haritov Cizotti - 10409439
 
-###  Caso de Uso 1: Ocupa Agenda do Professor
- **Identificador:** UC01
+### Caso de Uso 1: Cancela Aula
 
- **Nome:** Ocupa Agenda do Professor
+**Identificador:** UC01
 
- **Atores:** Responsável pelo aluno, Instituição Financeira
+**Nome:** Cancela Aula
 
- **Sumário:** O responsável pelo aluno adiciona o cartão na plataforma e confirma a aula, ocupando a agenda do professor após a confirmação do pagamento.
+**Atores:** Responsável pelo Aluno
 
- **Complexidade:** Média.
+**Sumário:** O responsável pelo aluno acessa o sistema para cancelar uma aula particular previamente reservada. O sistema processa o cancelamento e atualiza o status da aula.
 
-**Pré-condições:**
-O responsável deve ter escolhido o professor e solicitado a aula.
-Adicionou o cartão na plataforma e confirmou a solicitação da aula.
-A instituição financeira confirmou o pagamento.
+**Complexidade:** Baixa.
 
-**Pós-condição:**
-A agenda do professor é atualizada, indicando ocupação no horário específico para realizar as atividades educacionais planejadas.
+**Pré-condições:** O responsável pelo aluno deve estar registrado na plataforma e ter uma aula previamente reservada.
 
-**Pontos de Inclusão:** 
-Confirma Pagamento pela Instituição Financeira.
-Escolhe Professor e Solicita Aula pelo Responsável pelo Aluno.
+**Pós-condição:** A aula é cancelada no sistema e o professor é notificado sobre o cancelamento.
 
-**Pontos de Extensão:**
-Desocupa Agenda em caso de cancelamento da aula ou falha na confirmação do pagamento.
-Estorna Pagamento em caso de cancelamento da solicitação da aula ou falha técnica.
+**Pontos de Inclusão:** N/A
+
+**Pontos de Extensão:** N/A
 
 **Fluxo Principal:**
-O responsável pelo aluno escolhe o professor e solicita a aula.
-O responsável adiciona o cartão na plataforma e confirma a solicitação da aula.
-A instituição financeira confirma o pagamento.
-A agenda do professor é atualizada, indicando ocupação no horário específico para realizar as atividades educacionais planejadas.
+1. O responsável pelo aluno acessa o sistema.
+2. Navega até a seção de aulas reservadas.
+3. Seleciona a aula que deseja cancelar.
+4. Solicita o cancelamento da aula.
+5. O sistema verifica a solicitação e processa o cancelamento.
+6. O professor é notificado sobre o cancelamento da aula.
+7. O sistema atualiza o status da aula para 'cancelada'.
 
 **Fluxos Alternativos:**
-Alteração de Horários: O responsável pelo aluno pode optar por alterar apenas alguns horários, sem necessidade de ocupar toda a agenda.
-Cancelamento: O responsável pelo aluno pode cancelar a ocupação a qualquer momento antes da confirmação final.
+- Taxa de Cancelamento: Se o cancelamento ocorrer após o prazo permitido, o sistema informará sobre uma possível taxa de cancelamento.
 
 **Fluxos de Exceção:**
-Falha na Ocupação: Se ocorrer um erro técnico que impeça a ocupação, o sistema deve informar o responsável pelo aluno e sugerir uma nova tentativa mais tarde.
-Falha na Confirmação do Pagamento: Se a instituição financeira não conseguir confirmar o pagamento, o sistema deve informar o responsável pelo aluno e sugerir uma nova tentativa mais tarde.
+- Aula Não Encontrada: Se a aula não for encontrada ou já tiver sido cancelada, o sistema informará o responsável pelo aluno.
+- Permissões Insuficientes: Se o responsável pelo aluno não tiver permissões suficientes para cancelar a aula, ele será informado pelo sistema.
 
 **Regras de Negócio:**
-Validação de Dados: As informações inseridas devem ser validadas para garantir que estão no formato correto.
-Permissões de Acesso: O responsável pelo aluno deve ter permissões adequadas para realizar ocupações na agenda.
+- Política de Cancelamento: O sistema deve seguir a política de cancelamento estabelecida, incluindo prazos e taxas.
+- Notificação de Cancelamento: O professor deve ser notificado imediatamente após o cancelamento ser efetuado.
 
 <hr>
 
@@ -99,37 +94,42 @@ Permissões de Acesso: O responsável pelo aluno deve ter permissões adequadas 
 
 ## Samuel Lopes Pereira - 10403767
 
-### Caso de Uso 3: Realiza pagamento.
+### Caso de Uso 3: Compra da Aula
 
-<br>
+**Identificador:** UC03
 
-Identificador: UC03
+**Nome:** Compra da Aula
 
-Nome: Realiza Pagamento.
+**Atores:** Responsável pelo Aluno, Sistema de Aulas Particulares, Instituição Financeira
 
-Atores: Responsável pelo Aluno, Sistema Bancário (secundário).
+**Sumário:** Após a reserva de uma aula, o responsável pelo aluno procede ao pagamento da mesma através do sistema, que interage com a instituição financeira para completar a transação.
 
-Sumário: Responsável realiza pagamento da aula particular pela plataforma online.
+**Complexidade:** Média.
 
-Complexidade: Média.
+**Pré-condições:** A aula deve estar previamente reservada pelo responsável pelo aluno.
 
-Regras de Negócio: Pagamentos processados por gateway seguro, notificação enviada ao professor após a confirmação.
+**Pós-condição:** O pagamento é efetuado com sucesso e a aula é confirmada no sistema.
 
-Pré-condições: Responsável deve estar logado e ter solicitado a aula.
+**Pontos de Inclusão:** N/A
 
-Pós-condição: Pagamento processado e confirmado, notificação enviada.
+**Pontos de Extensão:** N/A
 
-* Fluxo Principal:
-1. O usuário acessa a seção de pagamento.
-1. Seleciona a opção para realizar um pagamento.
-1. Insere as informações necessárias nos campos relevantes (por exemplo, valor, método de pagamento).
-1. Confirma a realização do pagamento.
-* Fluxos Alternativos:
-1. Alteração de Método de Pagamento: O usuário pode optar por alterar o método de pagamento antes de confirmar a transação.
-1. Cancelamento: O usuário pode cancelar o pagamento a qualquer momento antes da confirmação final.
-* Fluxos de Exceção:
-1. Falha no Pagamento: Se ocorrer um erro técnico que impeça o pagamento, o sistema deve informar o usuário e sugerir uma nova tentativa mais tarde.
-* Regras de Negócio:
-1. Validação de Dados: As informações inseridas devem ser validadas para garantir que estão no formato correto.
-1. Permissões de Acesso: O usuário deve ter permissões adequadas para realizar pagamentos.
+**Fluxo Principal:**
+1. O responsável pelo aluno acessa o sistema após a reserva da aula.
+2. Seleciona a opção para realizar o pagamento da aula reservada.
+3. Insere os detalhes de pagamento necessários.
+4. O sistema envia a solicitação de pagamento para a instituição financeira.
+5. A instituição financeira processa o pagamento.
+6. O sistema recebe a confirmação do pagamento.
+7. A aula é confirmada no perfil do professor e no agendamento do aluno.
 
+**Fluxos Alternativos:**
+- Falha no Pagamento: Se o pagamento não for processado com sucesso pela instituição financeira, o sistema informará o responsável pelo aluno e solicitará uma nova tentativa de pagamento.
+
+**Fluxos de Exceção:**
+- Dados de Pagamento Inválidos: Se os detalhes de pagamento inseridos forem inválidos, o sistema solicitará que o responsável pelo aluno corrija os dados antes de prosseguir.
+- Permissões Insuficientes: Se o responsável pelo aluno não tiver permissões suficientes para realizar o pagamento, ele será informado pelo sistema.
+
+**Regras de Negócio:**
+- Validação dos Dados de Pagamento: O sistema deve validar os detalhes de pagamento para garantir que estão corretos e completos.
+- Confirmação de Pagamento: O sistema deve garantir que a confirmação do pagamento seja recebida antes de confirmar a aula no sistema.
