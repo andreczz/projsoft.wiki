@@ -51,39 +51,49 @@ Permissões de Acesso: O responsável pelo aluno deve ter permissões adequadas 
 
 ## Giovanni Alves Lavia - 10409448
 
-### Caso de Uso 2: Reserva aula 
+### Caso de Uso 2: Reserva Aula
 
 **Identificador:** UC02
 
-**Nome:** Atualiza Currículo
+**Nome:** Reserva Aula
 
-**Atores:** Professor, Sistema de Aulas Particulares
+**Atores:** Responsável pelo Aluno
 
-**Sumário:** O professor acessa a plataforma e atualiza seu currículo, permitindo que os responsáveis pelos alunos vejam suas qualificações e experiências atualizadas.
+**Sumário:** O responsável pelo aluno acessa o sistema para reservar uma aula particular. O sistema verifica a disponibilidade do professor e confirma a reserva se possível.
 
-**Complexidade:** Baixa.
+**Complexidade:** Média.
 
-**Pré-condições:** O professor deve estar registrado na plataforma e ter permissões para editar seu perfil.
+**Pré-condições:** O responsável pelo aluno deve estar registrado na plataforma e ter permissões para fazer reservas.
 
-**Pós-condição:** O currículo do professor é atualizado no sistema, refletindo as alterações feitas.
+**Pós-condição:** A aula é reservada e o professor é notificado, ou o responsável pelo aluno é informado que não foi possível fazer a reserva.
 
 **Pontos de Inclusão:** N/A
 
-**Pontos de Extensão:** N/A
+**Pontos de Extensão:**
+- Cancela Aula - O responsável pelo aluno pode cancelar a reserva da aula.
+- Compra da Aula - Após confirmar a reserva, o pagamento é processado pela instituição financeira.
 
-**Fluxo Principal:** O professor acessa a plataforma. Ele navega até a seção do perfil e seleciona a opção para editar o currículo. O professor faz as alterações necessárias e salva as mudanças. O sistema atualiza o currículo no perfil do professor.
+**Fluxo Principal:**
+1. O responsável pelo aluno acessa o sistema.
+2. Seleciona a opção para reservar uma aula.
+3. Escolhe um professor baseado na disponibilidade.
+4. Faz uma solicitação de reserva.
+5. O sistema verifica se o professor está disponível no horário solicitado.
+6. Se estiver disponível, a reserva é confirmada.
+7. O professor é notificado da reserva.
+8. O pagamento é processado através da instituição financeira associada.
 
 **Fluxos Alternativos:**
-Falha na Atualização - Se ocorrer um erro técnico que impeça a atualização, o sistema deve informar o professor e sugerir uma nova tentativa mais tarde.
-Visualização - Os responsáveis pelos alunos podem visualizar o currículo atualizado do professor ao visitar seu perfil.
+- Indisponibilidade do Professor: Se o professor não estiver disponível no horário solicitado, o sistema informa ao responsável pelo aluno para escolher outro horário ou professor.
+- Falha no Pagamento: Se houver um problema com o processamento do pagamento, o sistema informa ao responsável pelo aluno sobre a falha na transação.
 
 **Fluxos de Exceção:**
-Permissões Insuficientes - Se o professor não tiver permissões suficientes para editar seu currículo, ele será informado pelo sistema.
-Dados Inválidos - Se as informações inseridas não forem válidas ou estiverem incompletas, o sistema informará o professor para corrigi-las antes de salvar.
+- Permissões Insuficientes: Se o usuário não tiver permissões suficientes para fazer uma reserva, ele será informado pelo sistema.
+- Dados Inválidos: Se as informações inseridas forem inválidas ou incompletas durante o processo de reserva ou pagamento, o sistema solicitará correção antes da conclusão do processo.
 
 **Regras de Negócio:**
-Validação dos Dados - As informações inseridas devem ser validadas pelo sistema para garantir que estão no formato correto.
-Permissões de Acesso - O professor deve ter permissões adequadas para realizar alterações em seu próprio currículo.
+- Validação dos Dados: As informações inseridas devem ser validadas para garantir que estão corretas.
+- Permissões de Acesso: O responsável pelo aluno deve ter permissões adequadas para realizar a reserva.
 
 <hr>
 
@@ -122,3 +132,4 @@ Pós-condição: Pagamento processado e confirmado, notificação enviada.
 * Regras de Negócio:
 1. Validação de Dados: As informações inseridas devem ser validadas para garantir que estão no formato correto.
 1. Permissões de Acesso: O usuário deve ter permissões adequadas para realizar pagamentos.
+
