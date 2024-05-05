@@ -10,7 +10,7 @@
 
 **Atores:** Responsável pelo Aluno
 
-**Sumário:** O responsável pelo aluno acessa o sistema para cancelar uma aula particular previamente reservada. O sistema processa o cancelamento e atualiza o status da aula.
+**Sumário:** O responsável pelo aluno acessa o sistema para cancelar uma aula particular previamente reservada. O sistema processa o cancelamento e atualiza o status da aula, em seguida, o caso de uso "Desocupa Agenda do Professor e estorna compra" é acionado.
 
 **Complexidade:** Baixa.
 
@@ -54,7 +54,7 @@
 
 **Atores:** Responsável pelo Aluno
 
-**Sumário:** O responsável pelo aluno acessa o sistema para reservar uma aula particular. O sistema verifica a disponibilidade do professor e confirma a reserva se possível.
+**Sumário:** O responsável pelo aluno acessa o sistema para reservar uma aula particular após o a compra da aula na matéria desejada. O sistema verifica a disponibilidade do professor e confirma a reserva se possível.
 
 **Complexidade:** Média.
 
@@ -79,7 +79,7 @@
 8. O pagamento é processado através da instituição financeira associada.
 
 **Fluxos Alternativos:**
-- Indisponibilidade do Professor: Se o professor não estiver disponível no horário solicitado, o sistema informa ao responsável pelo aluno para escolher outro horário ou professor.
+- Indisponibilidade do Professor: Se o professor não estiver disponível no horário solicitado, o sistema informa ao responsável pelo aluno para escolher outro horário ou professor e então direciona o responsável para a escolha de outro professor.
 - Falha no Pagamento: Se houver um problema com o processamento do pagamento, o sistema informa ao responsável pelo aluno sobre a falha na transação.
 
 **Fluxos de Exceção:**
@@ -100,13 +100,13 @@
 
 **Nome:** Compra da Aula
 
-**Atores:** Responsável pelo Aluno, Sistema de Aulas Particulares, Instituição Financeira
+**Atores:** Responsável pelo Aluno, Sistema de Aulas Particulares, Instituição Financeira.
 
 **Sumário:** Após a reserva de uma aula, o responsável pelo aluno procede ao pagamento da mesma através do sistema, que interage com a instituição financeira para completar a transação.
 
 **Complexidade:** Média.
 
-**Pré-condições:** A aula deve estar previamente reservada pelo responsável pelo aluno.
+**Pré-condições:** O responsável deve estra cadastrado na plataforma e pré-selecionado a matéria desejada.
 
 **Pós-condição:** O pagamento é efetuado com sucesso e a aula é confirmada no sistema.
 
@@ -115,13 +115,13 @@
 **Pontos de Extensão:** N/A
 
 **Fluxo Principal:**
-1. O responsável pelo aluno acessa o sistema após a reserva da aula.
-2. Seleciona a opção para realizar o pagamento da aula reservada.
-3. Insere os detalhes de pagamento necessários.
+1. O responsável pelo aluno acessa o sistema após o cadastro.
+2. Seleciona a opção para realizar o pagamento da matéria desejada.
+3. Insere os detalhes de pagamento necessários (pagamento via cartão de crédito).
 4. O sistema envia a solicitação de pagamento para a instituição financeira.
 5. A instituição financeira processa o pagamento.
 6. O sistema recebe a confirmação do pagamento.
-7. A aula é confirmada no perfil do professor e no agendamento do aluno.
+7. A aula é confirmada e então o responsável pelo aluno pode agora selecionar o professor, data e hora de acordo com disponibilidade.
 
 **Fluxos Alternativos:**
 - Falha no Pagamento: Se o pagamento não for processado com sucesso pela instituição financeira, o sistema informará o responsável pelo aluno e solicitará uma nova tentativa de pagamento.
@@ -129,6 +129,7 @@
 **Fluxos de Exceção:**
 - Dados de Pagamento Inválidos: Se os detalhes de pagamento inseridos forem inválidos, o sistema solicitará que o responsável pelo aluno corrija os dados antes de prosseguir.
 - Permissões Insuficientes: Se o responsável pelo aluno não tiver permissões suficientes para realizar o pagamento, ele será informado pelo sistema.
+- Pagamento Duplicado: O sistema identifica a falha e estorna o valor indevido.
 
 **Regras de Negócio:**
 - Validação dos Dados de Pagamento: O sistema deve validar os detalhes de pagamento para garantir que estão corretos e completos.
