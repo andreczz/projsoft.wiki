@@ -12,4 +12,4 @@
 
 ## Samuel Lopes Pereira - 10403767
 
------ diagrama aqui -----
+![Compra da aula](https://github.com/andreczz/projsoft/assets/89709011/51ffa2a9-b060-4a91-9717-0f64c342c931)
