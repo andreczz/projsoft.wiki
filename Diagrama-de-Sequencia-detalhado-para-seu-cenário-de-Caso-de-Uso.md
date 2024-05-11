@@ -6,7 +6,7 @@
 
 ## Giovanni Alves Lavia - 10409448
 
-![Reserva Aula](https://github.com/andreczz/projsoft/assets/89709011/3ea0fd3f-d2d0-4ad4-87f1-56cfa5303e57)
+![image](https://github.com/andreczz/projsoft/assets/89709011/1919c8a9-bdfa-487f-8810-07ee8bcefe0b)
 
 <hr>
 
