@@ -12,4 +12,4 @@
 
 ## Samuel Lopes Pereira - 10403767
 
-![Compra da aula](https://github.com/andreczz/projsoft/assets/89709011/51ffa2a9-b060-4a91-9717-0f64c342c931)
+![Imagem do WhatsApp de 2024-05-23 à(s) 01 35 54_a173e253](https://github.com/andreczz/projsoft/assets/150637524/a85a01b9-a00a-4992-899d-af5bc50f11d4)
