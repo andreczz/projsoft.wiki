@@ -54,11 +54,11 @@
 
 **Atores:** Responsável pelo Aluno
 
-**Sumário:** O responsável pelo aluno acessa o sistema para reservar uma aula particular após o a compra da aula na matéria desejada. O sistema verifica a disponibilidade do professor e confirma a reserva se possível.
+**Sumário:** O responsável pelo aluno acessa o sistema, identifica a aula que deseja agendar e então reserva uma aula particular com o professor e horário de preferência. Isso ocorre após a compra da aula na matéria desejada. O sistema verifica a disponibilidade do professor e confirma a reserva se possível.
 
 **Complexidade:** Média.
 
-**Pré-condições:** O responsável pelo aluno deve estar registrado na plataforma e ter permissões para fazer reservas.
+**Pré-condições:** O responsável pelo aluno deve estar registrado na plataforma, ter permissões para fazer reservas e previamente ter feito a compra de uma ou mais aulas.
 
 **Pós-condição:** A aula é reservada e o professor é notificado, ou o responsável pelo aluno é informado que não foi possível fazer a reserva.
 
@@ -69,18 +69,17 @@
 - Compra da Aula - Após confirmar a reserva, o pagamento é processado pela instituição financeira.
 
 **Fluxo Principal:**
-1. O responsável pelo aluno acessa o sistema.
-2. Seleciona a opção para reservar uma aula.
-3. Escolhe um professor baseado na disponibilidade.
-4. Faz uma solicitação de reserva.
-5. O sistema verifica se o professor está disponível no horário solicitado.
-6. Se estiver disponível, a reserva é confirmada.
-7. O professor é notificado da reserva.
-8. O pagamento é processado através da instituição financeira associada.
+
+1.O responsável pelo aluno acessa o sistema.
+2.Seleciona a opção para reservar uma aula já comprada.
+3.Escolhe um professor baseado na disponibilidade.
+4.Faz uma solicitação de reserva.
+5.O sistema verifica se o professor está disponível no horário solicitado.
+6.Se estiver disponível, a reserva é confirmada.
+7.O professor é notificado da reserva.
 
 **Fluxos Alternativos:**
 - Indisponibilidade do Professor: Se o professor não estiver disponível no horário solicitado, o sistema informa ao responsável pelo aluno para escolher outro horário ou professor e então direciona o responsável para a escolha de outro professor.
-- Falha no Pagamento: Se houver um problema com o processamento do pagamento, o sistema informa ao responsável pelo aluno sobre a falha na transação.
 
 **Fluxos de Exceção:**
 - Permissões Insuficientes: Se o usuário não tiver permissões suficientes para fazer uma reserva, ele será informado pelo sistema.
@@ -102,7 +101,7 @@
 
 **Atores:** Responsável pelo Aluno, Sistema de Aulas Particulares, Instituição Financeira.
 
-**Sumário:** Após a reserva de uma aula, o responsável pelo aluno procede ao pagamento da mesma através do sistema, que interage com a instituição financeira para completar a transação.
+**Sumário:** Após verificar o catálogo de opções de matérias e aulas, o responsável compra uma aula ou mais de acordo com sua necessidade, para depois efetuar a escolha do professor e agendar o horário. As aulas compradas ficam disponíveis em uma aba separada onde é feito a reserva da aula na agenda do professor escolhido. A compra é feita com cartão de crédito e por isso interage com a instituição financeira para completar a transação.
 
 **Complexidade:** Média.
 
