@@ -8,6 +8,10 @@
 
 ![Reserva aula detalhado](https://github.com/andreczz/projsoft/assets/89709011/fc724cd9-c4e2-4140-975c-e927f8a66946)
 
+### Diagrama após correções:
+
+![Reserva aula](https://github.com/andreczz/projsoft/assets/89709011/f0d724f6-a0ae-46bf-9811-f7e6ba167440)
+
 <hr>
 
 ## Samuel Lopes Pereira - 10403767
