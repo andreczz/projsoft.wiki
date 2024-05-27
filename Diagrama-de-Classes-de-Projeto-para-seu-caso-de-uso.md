@@ -8,6 +8,10 @@
 
 ![image](https://github.com/andreczz/projsoft/assets/89709011/ac4053db-1b2f-4062-8034-0849db1b8222)
 
+### Diagrama após correções:
+
+![image](https://github.com/andreczz/projsoft/assets/89709011/342de65d-a74e-4f06-badd-e102dc9735f8)
+
 <hr>
 
 ## Samuel Lopes Pereira - 10403767
