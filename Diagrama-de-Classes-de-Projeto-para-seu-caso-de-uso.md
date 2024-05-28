@@ -1,6 +1,6 @@
 ## André Araújo Haritov Cizotti - 10409439
 
-![image](https://github.com/andreczz/projsoft/assets/145213573/e12fe5f1-2eec-4872-84e6-8e4895eff055)
+![image](https://github.com/andreczz/projsoft/assets/145213573/d930de9d-9300-4714-9b91-fa8123ab5926)
 
 <hr>
 
