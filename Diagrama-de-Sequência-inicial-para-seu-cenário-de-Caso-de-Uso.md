@@ -4,7 +4,7 @@
 
 ### Diagrama após as correções:
 
-![image](https://github.com/andreczz/projsoft/assets/145213573/e4d9316c-8980-4dcf-a336-0dd817272258)
+![Cancela Aula](https://github.com/andreczz/projsoft/assets/145213573/5b5d40bd-78a1-4270-93b1-3dcbd97b98e0)
 
 
 <hr>
