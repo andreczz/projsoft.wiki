@@ -2,6 +2,11 @@
 
 ![Cancela aula](https://github.com/andreczz/projsoft/assets/89709011/8c04bdef-c396-4a7e-a028-95624260d2d8)
 
+### Diagrama após as correções:
+
+![image](https://github.com/andreczz/projsoft/assets/145213573/e4d9316c-8980-4dcf-a336-0dd817272258)
+
+
 <hr>
 
 ## Giovanni Alves Lavia - 10409448
