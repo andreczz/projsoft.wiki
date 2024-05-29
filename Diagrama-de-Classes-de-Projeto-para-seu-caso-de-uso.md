@@ -17,3 +17,8 @@
 ## Samuel Lopes Pereira - 10403767
 
 ![image](https://github.com/andreczz/projsoft/assets/89709011/d688fb5d-f35b-4764-80f8-edfe0f99a7fb)
+
+### Diagrama após correções:
+
+![Imagem do WhatsApp de 2024-05-29 à(s) 02 37 22_a1849a1c](https://github.com/andreczz/projsoft/assets/150637524/c8a18c38-4027-4f5d-b026-d3a32d01b0bd)
+
