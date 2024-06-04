@@ -20,5 +20,5 @@
 
 ### Diagrama após correções:
 
-![Imagem do WhatsApp de 2024-06-03 à(s) 22 28 34_edf32d28](https://github.com/andreczz/projsoft/assets/150637524/08a582e9-c494-4601-8c83-45f3b7c3923e)
+![Imagem do WhatsApp de 2024-06-03 à(s) 22 32 15_d43e5a1e](https://github.com/andreczz/projsoft/assets/150637524/986d7c54-16f2-445e-826e-fc4753e69744)
 
