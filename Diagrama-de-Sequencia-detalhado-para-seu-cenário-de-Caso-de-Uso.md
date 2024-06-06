@@ -19,4 +19,9 @@
 
 ![Imagem do WhatsApp de 2024-06-03 à(s) 22 39 25_4bb6e7ae](https://github.com/andreczz/projsoft/assets/150637524/41dca1fc-7b3d-4fe0-ad84-2b7eb2ca2bb4)
 
+### Diagrama após correções:
+
+![Imagem do WhatsApp de 2024-06-05 à(s) 23 58 17_81cf2603](https://github.com/andreczz/projsoft/assets/150637524/e7eebabd-3230-478f-9363-fd0dcb3930a4)
+
+
 
