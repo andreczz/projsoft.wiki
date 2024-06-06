@@ -2,6 +2,10 @@
 
 ![image](https://github.com/andreczz/projsoft/assets/145213573/43859ebf-52c2-47b2-8cae-86a89a6c10a2)
 
+### Diagrama Após Correções:
+![image](https://github.com/andreczz/projsoft/assets/145213573/1b6f33c0-477f-4323-a7cb-b405c1882080)
+
+
 
 <hr>
 
