@@ -2,6 +2,11 @@
 
 ![image](https://github.com/andreczz/projsoft/assets/145213573/59ef25d1-5032-47eb-9d66-aee8a91abee5)
 
+### Diagrama Após Correções:
+
+![image](https://github.com/andreczz/projsoft/assets/145213573/f71f83e5-7025-49ff-ae6c-32d33bacb8dc)
+
+
 <hr>
 
 ## Giovanni Alves Lavia - 10409448
