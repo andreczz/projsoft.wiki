@@ -18,7 +18,11 @@
 
 ![image](https://github.com/andreczz/projsoft/assets/89709011/d688fb5d-f35b-4764-80f8-edfe0f99a7fb)
 
-### Diagrama após correções:
+### Diagrama apos 1 correção:
 
 ![Imagem do WhatsApp de 2024-06-03 à(s) 22 32 15_d43e5a1e](https://github.com/andreczz/projsoft/assets/150637524/986d7c54-16f2-445e-826e-fc4753e69744)
+
+### Diagrama apos 2 correçoes:
+
+![Imagem do WhatsApp de 2024-06-06 à(s) 00 23 24_7280ce9d](https://github.com/andreczz/projsoft/assets/150637524/2eda0b76-be0b-4184-93d9-9c5f82f3fd98)
 
